@@ -1,0 +1,8 @@
+{
+  "name": "Fortress AI - Fraud Detection System",
+  "description": "A high-security banking-style web application for real-time credit card fraud detection featuring Explainable AI (XAI) insights, role-based access, and professional fintech UI.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
